@@ -36,10 +36,15 @@ Claude Code starts each conversation from zero. project-memory gives it a memory
 
 **Your Claude Code usage limits as little batteries under your prompt.**
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zdraveski/claude-juice/main/docs/images/hero-dark.png">
+  <img src="https://raw.githubusercontent.com/zdraveski/claude-juice/main/docs/images/hero-light.png" alt="A Claude Code window with juice under the prompt: Memory 64% and Session 47% in green, Weekly 52% in amber with ! and a reset time, Fable 41% in violet.">
+</picture>
+
 - **Four batteries:** the 5-hour session, the weekly limit, the Fable limit, and how full the current chat is.
 - **Counts like Anthropic's usage page** and shows when each limit resets.
 - **Warns you before you run out**, with `!` and `!!`.
-- **12 ready-made looks and 13 colour sets.** Try them all in the browser before installing.
+- **15 ready-made looks and 14 colour sets.** Try them all in the browser before installing.
 - **One-step undo:** `/juice restore` brings back your old status line.
 
 ```
@@ -53,10 +58,8 @@ Claude Code starts each conversation from zero. project-memory gives it a memory
 
 #### How I work
 
-- **Tested on three systems.** Every change runs the full test suite on Windows, macOS and Linux.
-- **Mutation testing.** project-memory deliberately breaks its own code, about 1,170 ways, to check the tests notice every one. A change can't merge while a break in the code it touches goes unnoticed.
-- **Security checks.** Both projects are scanned by CodeQL. project-memory also runs dependency review and [zizmor](https://github.com/zizmorcore/zizmor) on its GitHub workflows, with every action pinned to an exact version.
-- **Small releases with changelogs**, so you can see what changed and why.
+Every change runs the full test suite on Windows, macOS and Linux, and both projects are scanned by CodeQL. project-memory also runs mutation testing (about 1,170 deliberate breaks the tests must catch), dependency review and [zizmor](https://github.com/zizmorcore/zizmor).
+Releases are small and each one has a changelog entry.
 
 #### Get in touch
 
